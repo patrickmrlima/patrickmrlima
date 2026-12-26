@@ -1,12 +1,13 @@
 # Hi there 👋
 
-I'm a PhD Student in Quantum Optics and Quantum Information at Quantum Optics Lab. - UFMG/Brazil. Welcome to my GitHub profile!
+I hold a PhD in Quantum Optics and Quantum Information, working at the theory–experiment interface at UFMG (Brazil). Welcome to my GitHub profile!
 
 - 🔭 I’m currently working on:
-  - Causal structure within quantum mechanics
-  - Context Incompatibility in Quantum Systems
-  - Structured Light Beams: Generation and Quantum Imaging 
-  - Data Analysis & Visualization, Optimization and Automation for a Quantum Optics Lab
+  - Causal structures in Quantum Mechanics
+  - Foundational resources in quantum systems
+  - Applications in Quantum Key Distribution (QKD)
+  - Structured light beams: generation and quantum imaging
+  - Data analysis, visualization, optimization, and automation for a Quantum Optics lab
 - 💬 Ask me about quantum weirdness
 - ❌ Don't ask me about quantum weirdos
 - 🐍 Python charmer
@@ -17,7 +18,7 @@ I'm a PhD Student in Quantum Optics and Quantum Information at Quantum Optics La
 ---
 
 - 📫 How to reach me: [patrickmrlima@gmail.com](mailto:patrickmrlima@gmail.com)
-- 🔎 Orcid: [https://orcid.org/0000-0001-9004-141X](https://orcid.org/0000-0001-9004-141X)
+- 🔎 Orcid: [0000-0001-9004-141X](https://orcid.org/0000-0001-9004-141X)
 
 ---
 
